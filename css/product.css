@@ -29,7 +29,7 @@
   color: #6B7280;
   transition: color 0.2s;
 }
-.breadcrumb-nav a:hover { color: #2563EB; }
+.breadcrumb-nav a:hover { color: #D4AF37; }
 .bc-sep { color: #D1D5DB; }
 .breadcrumb-nav [aria-current="page"] { color: #111; font-weight: 500; }
 
@@ -114,7 +114,7 @@
   object-fit: cover;
   display: block;
 }
-.gallery-thumb.active { border-color: #2563EB; }
+.gallery-thumb.active { border-color: #D4AF37; }
 .gallery-thumb:hover { border-color: #93C5FD; }
 
 /* Info Panel */
@@ -146,7 +146,7 @@
   font-family: var(--font-head);
   font-size: 20px;
   font-weight: 700;
-  color: #2563EB;
+  color: #D4AF37;
   margin-bottom: 4px;
 }
 .pd-price-note {
@@ -203,7 +203,7 @@
 .pd-highlight svg {
   width: 16px;
   height: 16px;
-  fill: #2563EB;
+  fill: #D4AF37;
   flex-shrink: 0;
 }
 
@@ -236,7 +236,7 @@
   transition: color 0.2s, border-color 0.2s;
 }
 .pd-tab-btn:hover { color: #111; }
-.pd-tab-btn.active { color: #2563EB; border-bottom-color: #2563EB; }
+.pd-tab-btn.active { color: #D4AF37; border-bottom-color: #D4AF37; }
 
 .pd-tabs-content { padding-top: 36px; }
 .pd-tab-panel { display: none; }
@@ -299,7 +299,7 @@
   flex-shrink: 0;
   width: 28px;
   height: 28px;
-  background: #2563EB;
+  background: #D4AF37;
   color: #fff;
   border-radius: 50%;
   display: flex;
@@ -353,11 +353,11 @@
   margin-bottom: 16px;
   transition: background 0.25s;
 }
-.pf-card:hover .pf-icon { background: #2563EB; }
+.pf-card:hover .pf-icon { background: #D4AF37; }
 .pf-icon svg {
   width: 20px;
   height: 20px;
-  fill: #2563EB;
+  fill: #D4AF37;
   transition: fill 0.25s;
 }
 .pf-card:hover .pf-icon svg { fill: #fff; }
@@ -468,7 +468,7 @@
 .related-category {
   font-size: 11px;
   font-weight: 700;
-  color: #2563EB;
+  color: #D4AF37;
   text-transform: uppercase;
   letter-spacing: 1px;
   flex-shrink: 0;
@@ -485,7 +485,7 @@
   font-size: 16px;
   transition: color 0.2s, transform 0.2s;
 }
-.related-card:hover .related-arrow { color: #2563EB; transform: translateX(3px); }
+.related-card:hover .related-arrow { color: #D4AF37; transform: translateX(3px); }
 
 /* ── Not Found ───────────────────────────────────────────────*/
 .pd-not-found {

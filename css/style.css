@@ -23,8 +23,8 @@ button { border: none; cursor: pointer; font-family: inherit; }
 
 /* ---------- VARIABLES ---------- */
 :root {
-  --blue:       #2563EB;
-  --blue-dark:  #1D4ED8;
+  --blue:       #D4AF37;
+  --blue-dark:  #B5952F;
   --dark:       #111827;
   --dark2:      #1F2937;
   --gray:       #6B7280;
