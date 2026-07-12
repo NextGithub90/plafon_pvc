@@ -61,22 +61,4 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
-// ---------- SLIDER DOTS (Categories) ----------
-const sliderDots = document.querySelectorAll('.slider-dot');
-// On mobile, dots animate (desktop always shows all 3)
-sliderDots.forEach(dot => {
-  dot.addEventListener('click', () => {
-    sliderDots.forEach(d => d.classList.remove('active'));
-    dot.classList.add('active');
-  });
-});
-
-// Auto-rotate dots (visual only on mobile)
-let currentDot = 0;
-setInterval(() => {
-  sliderDots.forEach(d => d.classList.remove('active'));
-  currentDot = (currentDot + 1) % sliderDots.length;
-  sliderDots[currentDot].classList.add('active');
-}, 3500);
-
 console.log('✅ PlafonPVC Loaded');

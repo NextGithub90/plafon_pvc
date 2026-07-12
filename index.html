@@ -22,7 +22,7 @@
     <a href="#hero">Beranda</a>
     <a href="#about">Tentang</a>
     <a href="#categories">Layanan</a>
-    <a href="#products">Galeri</a>
+    <a href="portfolio.html">Portofolio</a>
     <a href="#why-us">Keunggulan</a>
     <a href="#faq">FAQ</a>
     <a href="#contact">Kontak</a>
@@ -49,7 +49,7 @@
         <a href="#hero" class="active" id="nav-beranda">Beranda</a>
         <a href="#about" id="nav-about">Tentang</a>
         <a href="#categories" id="nav-layanan">Layanan</a>
-        <a href="#products" id="nav-galeri">Galeri</a>
+        <a href="portfolio.html" id="nav-galeri">Portofolio</a>
         <a href="#faq" id="nav-faq">FAQ</a>
         <a href="#contact" id="nav-kontak">Kontak</a>
       </nav>
@@ -89,9 +89,8 @@
       </p>
 
       <div class="hero-btns">
-        <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20jadwalkan%20survey%20gratis%20plafon" class="btn-blue" id="hero-btn-survey" target="_blank" rel="noopener">📋 Jadwalkan Survey Gratis</a>
-        <a href="#products"
-          class="btn-outline-white" id="hero-btn-galeri">Lihat Galeri Proyek</a>
+        <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20jadwalkan%20konsultasi%20gratis" class="btn-blue btn-wa-pulse" id="hero-btn-survey" target="_blank" rel="noopener">Konsultasi Gratis / Hubungi WhatsApp</a>
+        <a href="portfolio.html" class="btn-outline-white" id="hero-btn-galeri">Lihat Portofolio</a>
       </div>
 
       <!-- Social row -->
@@ -148,9 +147,12 @@
             ratusan proyek — dari rumah tinggal, ruko, hingga gedung komersial. Kami tidak sekadar memasang,
             kami memastikan setiap hasil pekerjaan rapi, presisi, dan tahan lama.
           </p>
-          <p class="about-desc">
+          <p class="about-desc" style="margin-bottom:12px;">
             Tim kami berpengalaman di bidang konstruksi plafon, menggunakan material PVC premium grade-A yang
             anti-lembab dan anti-rayap. Setiap proyek disertai garansi pengerjaan agar Anda tenang jangka panjang.
+          </p>
+          <p class="about-desc" style="background:#F3F4F6; padding:12px 16px; border-left:4px solid #D4AF37; font-weight:500; font-size:13.5px; color:#111;">
+            📍 <strong>Area Layanan:</strong> Surabaya, Sidoarjo, Gresik, dan sekitarnya.
           </p>
           <a href="https://wa.me/6285712345678?text=Halo%20Okenzo%20Plavon,%20saya%20ingin%20konsultasi%20pemasangan"
             class="btn-blue" id="about-wa-btn" target="_blank" rel="noopener">
@@ -176,51 +178,49 @@
 
       <div class="cat-slider-wrap">
         <div class="cat-slider" id="cat-slider">
-
-          <!-- Layanan 1: Pemasangan Baru -->
-          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20pasang%20plafon%20PVC%20baru" class="cat-item reveal" target="_blank" rel="noopener">
-            <img src="assets/images/hero_bg.jpg" alt="Pemasangan Plafon PVC Baru" class="cat-item-img"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="cat-item-img placeholder-img"
-              style="display:none; background:linear-gradient(135deg,#7B5E2A,#C8941A);">🏠</div>
+          <!-- Layanan 1 -->
+          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20pasang%20plafon%20PVC" class="cat-item reveal" target="_blank" rel="noopener">
+            <div class="cat-item-img placeholder-img" style="background:linear-gradient(135deg,#7B5E2A,#C8941A); color:#fff; font-size:13px; font-weight:600;">FOTO PLAFON PVC</div>
             <div class="cat-item-label">
-              <h3>Pemasangan Plafon Baru</h3>
-              <p style="font-size:12px; color:rgba(255,255,255,0.8); margin-top:4px;">Hunian, ruko &amp; gedung komersial</p>
+              <h3>Plafon PVC</h3>
             </div>
           </a>
-
-          <!-- Layanan 2: Renovasi -->
-          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20renovasi%20plafon" class="cat-item reveal" target="_blank" rel="noopener">
-            <img src="assets/images/wpc_panel.jpg" alt="Renovasi dan Ganti Plafon" class="cat-item-img"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="cat-item-img placeholder-img"
-              style="display:none; background:linear-gradient(135deg,#2a4a6a,#3a7ab2);">🔧</div>
+          <!-- Layanan 2 -->
+          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20pasang%20plafon%20gypsum" class="cat-item reveal" target="_blank" rel="noopener">
+            <div class="cat-item-img placeholder-img" style="background:linear-gradient(135deg,#4F46E5,#3730A3); color:#fff; font-size:13px; font-weight:600;">FOTO PLAFON GYPSUM</div>
             <div class="cat-item-label">
-              <h3>Renovasi &amp; Ganti Plafon</h3>
-              <p style="font-size:12px; color:rgba(255,255,255,0.8); margin-top:4px;">Bongkar lama, perbaiki rangka, pasang baru</p>
+              <h3>Plafon Gypsum</h3>
             </div>
           </a>
-
-          <!-- Layanan 3: Survey Gratis -->
-          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20jadwalkan%20survey%20gratis" class="cat-item reveal" target="_blank" rel="noopener">
-            <img src="assets/images/wallboard_panel.jpg" alt="Survey dan Konsultasi Gratis" class="cat-item-img"
-              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="cat-item-img placeholder-img"
-              style="display:none; background:linear-gradient(135deg,#3a5a2a,#62942a);">📐</div>
+          <!-- Layanan 3 -->
+          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20pasang%20plafon%20grc" class="cat-item reveal" target="_blank" rel="noopener">
+            <div class="cat-item-img placeholder-img" style="background:linear-gradient(135deg,#7B5E2A,#C8941A); color:#fff; font-size:13px; font-weight:600;">FOTO PLAFON GRC</div>
             <div class="cat-item-label">
-              <h3>Survey &amp; Konsultasi Gratis</h3>
-              <p style="font-size:12px; color:rgba(255,255,255,0.8); margin-top:4px;">Kunjungan lokasi &amp; estimasi biaya gratis</p>
+              <h3>Plafon GRC</h3>
             </div>
           </a>
-
+          <!-- Layanan 4 -->
+          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20pasang%20atap%20baja%20ringan" class="cat-item reveal" target="_blank" rel="noopener">
+            <div class="cat-item-img placeholder-img" style="background:linear-gradient(135deg,#4F46E5,#3730A3); color:#fff; font-size:13px; font-weight:600;">FOTO BAJA RINGAN</div>
+            <div class="cat-item-label">
+              <h3>Atap Baja Ringan</h3>
+            </div>
+          </a>
+          <!-- Layanan 5 -->
+          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20pasang%20kanopi" class="cat-item reveal" target="_blank" rel="noopener">
+            <div class="cat-item-img placeholder-img" style="background:linear-gradient(135deg,#7B5E2A,#C8941A); color:#fff; font-size:13px; font-weight:600;">FOTO KANOPI</div>
+            <div class="cat-item-label">
+              <h3>Kanopi Baja Ringan</h3>
+            </div>
+          </a>
+          <!-- Layanan 6 -->
+          <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20renovasi%20rumah" class="cat-item reveal" target="_blank" rel="noopener">
+            <div class="cat-item-img placeholder-img" style="background:linear-gradient(135deg,#4F46E5,#3730A3); color:#fff; font-size:13px; font-weight:600;">FOTO RENOVASI</div>
+            <div class="cat-item-label">
+              <h3>Renovasi Rumah</h3>
+            </div>
+          </a>
         </div>
-      </div>
-
-      <!-- Dots -->
-      <div class="slider-dots" id="slider-dots">
-        <div class="slider-dot active" data-index="0"></div>
-        <div class="slider-dot" data-index="1"></div>
-        <div class="slider-dot" data-index="2"></div>
       </div>
     </div>
   </section>
@@ -235,9 +235,9 @@
           <div class="section-eyebrow">Portfolio</div>
           <h2 class="products-heading">Hasil Pengerjaan<br />Proyek Kami</h2>
         </div>
-        <a href="https://wa.me/6285712345678?text=Halo,%20saya%20ingin%20konsultasi%20pemasangan%20plafon" class="btn-blue"
-          id="products-wa-btn" target="_blank" rel="noopener">
-          Konsultasi via WA
+        <a href="portfolio.html" class="btn-blue" style="background:#fff; color:#111; padding: 10px 22px; font-weight:600; font-size:13px; align-items:center;"
+          id="products-wa-btn">
+          Lihat Semua Portofolio →
         </a>
       </div>
 
@@ -611,7 +611,7 @@
             <li><a href="#hero">Beranda</a></li>
             <li><a href="#about">Tentang Kami</a></li>
             <li><a href="#categories">Layanan</a></li>
-            <li><a href="#products">Galeri Proyek</a></li>
+            <li><a href="portfolio.html">Portofolio Proyek</a></li>
             <li><a href="#why-us">Keunggulan</a></li>
             <li><a href="#faq">FAQ</a></li>
             <li><a href="#contact">Kontak</a></li>
@@ -622,11 +622,11 @@
         <div class="footer-col">
           <h4>Layanan</h4>
           <ul>
-            <li><a href="https://wa.me/6285712345678">Pemasangan Plafon Baru</a></li>
-            <li><a href="https://wa.me/6285712345678">Renovasi &amp; Ganti Plafon</a></li>
-            <li><a href="https://wa.me/6285712345678">Survey &amp; Konsultasi Gratis</a></li>
-            <li><a href="https://wa.me/6285712345678">Plafon Hunian</a></li>
-            <li><a href="https://wa.me/6285712345678">Plafon Komersial</a></li>
+            <li><a href="https://wa.me/6285712345678">Plafon PVC &amp; Gypsum</a></li>
+            <li><a href="https://wa.me/6285712345678">Kanopi &amp; Atap Baja Ringan</a></li>
+            <li><a href="https://wa.me/6285712345678">Plafon GRC</a></li>
+            <li><a href="https://wa.me/6285712345678">Renovasi Rumah</a></li>
+            <li><a href="https://wa.me/6285712345678">Konsultasi Gratis</a></li>
           </ul>
         </div>
 
@@ -635,9 +635,9 @@
           <h4>Informasi</h4>
           <ul>
             <li><a href="#faq">FAQ</a></li>
-            <li><a href="#contact">Estimasi Harga</a></li>
+            <li><a href="#contact">Area Layanan: Surabaya, Sidoarjo, Gresik</a></li>
             <li><a href="#why-us">Garansi Pengerjaan</a></li>
-            <li><a href="#contact">Area Layanan</a></li>
+            <li><a href="portfolio.html">Portofolio</a></li>
             <li><a href="https://wa.me/6285712345678">Hubungi Kami</a></li>
           </ul>
         </div>
